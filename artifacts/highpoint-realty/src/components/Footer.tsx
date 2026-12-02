@@ -29,7 +29,7 @@ export default function Footer() {
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="High Point Realty on Instagram" className="w-9 h-9 bg-white/10 hover:bg-[#C9A84C] rounded-full flex items-center justify-center transition-colors">
                 <Instagram size={16} />
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="High Point Realty on YouTube" className="w-9 h-9 bg-white/10 hover:bg-[#C9A84C] rounded-full flex items-center justify-center transition-colors">
+              <a href="https://www.youtube.com/@HighPointRealtyandAuction" target="_blank" rel="noopener noreferrer" aria-label="High Point Realty on YouTube" className="w-9 h-9 bg-white/10 hover:bg-[#C9A84C] rounded-full flex items-center justify-center transition-colors">
                 <Youtube size={16} />
               </a>
             </div>
